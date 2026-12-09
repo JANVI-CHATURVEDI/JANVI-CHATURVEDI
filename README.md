@@ -31,15 +31,17 @@ I'm a full-stack developer from Kanpur, India. I like owning a feature from the 
 
 ## Projects
 
-| Project | What it does | Built with |
-| :-- | :-- | :-- |
-| **SwachDrishti**<br>2026<br>[Demo](https://swachdrishti.vercel.app) / [Code](https://github.com/JANVI-CHATURVEDI/SwachDrishti) | Users report garbage with a GPS pin and photo. AI scores each report, supervisors dispatch workers from a live map, and users verify the fix. | Django, React, PostgreSQL, Leaflet |
-| **CivicConnect AI**<br>2026, in progress<br>[Code](https://github.com/JANVI-CHATURVEDI/CivicConnect) | Civic issue reporting by photo or voice in Hindi, Hinglish or English. Gemini vision scores priority and explains why, with SLA tracking and duplicate detection. | Django, PostgreSQL, Docker, Gemini |
-| **Travel Explorer**<br>2026, in progress<br>[Demo](https://travel-destination-explorer-neon.vercel.app/) / [Code](https://github.com/JANVI-CHATURVEDI/Travel-Destination-Explorer) | 24 places across 6 regions with live photos, weather and facts from Wikipedia and Open-Meteo, filters, forecasts and a map. | React, Tailwind CSS, Leaflet |
-| **TWEET**<br>2025<br>[Code](https://github.com/JANVI-CHATURVEDI/TWEET) | Microblogging with auth, profiles, media posts, likes, follows and optimized queries. | Django, PostgreSQL, Tailwind CSS |
-| **Dev LinkTree**<br>2025, in progress<br>[Demo](https://dev-link-tree.vercel.app/) / [Code](https://github.com/JANVI-CHATURVEDI/DevLinkTree) | Link-in-bio builder with a drag-and-drop editor, live preview and themes. | React, Tailwind CSS |
-| **One-Time Secret**<br>2025<br>[Demo](https://one-time-msg.vercel.app/) / [Code](https://github.com/JANVI-CHATURVEDI/one-time-msg) | Messages that can be read only once, with auto-expiry and secure media. | React, Appwrite, Tailwind CSS |
-| **Coffee Shop**<br>2024<br>[Demo](https://cofeeshop-kappa.vercel.app/) / [Code](https://github.com/JANVI-CHATURVEDI/Cofeeshop) | Responsive landing page with a menu showcase, built solo. | HTML, Tailwind CSS |
+<p align="center">
+<a href="https://swachdrishti.vercel.app"><img src="assets/readme/cards/swachdrishti.svg" alt="SwachDrishti" width="48%"></a>
+<a href="https://github.com/JANVI-CHATURVEDI/CivicConnect"><img src="assets/readme/cards/civicconnect.svg" alt="CivicConnect AI" width="48%"></a>
+<a href="https://travel-destination-explorer-neon.vercel.app/"><img src="assets/readme/cards/travel-explorer.svg" alt="Travel Explorer" width="48%"></a>
+<a href="https://github.com/JANVI-CHATURVEDI/TWEET"><img src="assets/readme/cards/tweet.svg" alt="TWEET" width="48%"></a>
+<a href="https://dev-link-tree.vercel.app/"><img src="assets/readme/cards/dev-linktree.svg" alt="Dev LinkTree" width="48%"></a>
+<a href="https://one-time-msg.vercel.app/"><img src="assets/readme/cards/one-time-secret.svg" alt="One-Time Secret" width="48%"></a>
+<a href="https://cofeeshop-kappa.vercel.app/"><img src="assets/readme/cards/coffee-shop.svg" alt="Coffee Shop" width="48%"></a>
+</p>
+
+Each card opens the live demo, or the source code where there is no demo. Source code: [SwachDrishti](https://github.com/JANVI-CHATURVEDI/SwachDrishti) / [CivicConnect AI](https://github.com/JANVI-CHATURVEDI/CivicConnect) / [Travel Explorer](https://github.com/JANVI-CHATURVEDI/Travel-Destination-Explorer) / [TWEET](https://github.com/JANVI-CHATURVEDI/TWEET) / [Dev LinkTree](https://github.com/JANVI-CHATURVEDI/DevLinkTree) / [One-Time Secret](https://github.com/JANVI-CHATURVEDI/one-time-msg) / [Coffee Shop](https://github.com/JANVI-CHATURVEDI/Cofeeshop).
 
 ## Experience
 

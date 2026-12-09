@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 262" width="580" height="262" role="img" aria-label="CivicConnect AI"><title>CivicConnect AI</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0.9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<rect x="0.5" y="0.5" width="579" height="261" rx="18" fill="#000" stroke="#444"/>
+<rect x="28" y="0" width="200" height="2" fill="url(#g)"/>
+<text x="28" y="56" font-family="'Helvetica Neue','Avenir Next','Segoe UI',Arial,sans-serif" font-size="27" font-weight="600" fill="#fff">CivicConnect AI</text>
+<text x="28" y="80" font-family="'Helvetica Neue','Avenir Next','Segoe UI',Arial,sans-serif" font-size="14" fill="#8c8c8c" letter-spacing="1">2026</text>
+<rect x="437.5" y="34.5" width="114" height="25" rx="12.5" fill="none" stroke="#fff"/><circle cx="452" cy="47" r="3.5" fill="#fff"><animate attributeName="opacity" dur="1.8s" repeatCount="indefinite" values="1;0.2;1"/></circle><text x="506.5" y="52" text-anchor="middle" font-family="'Helvetica Neue','Avenir Next','Segoe UI',Arial,sans-serif" font-size="13" fill="#fff">in progress</text>
+<text x="28" y="116" font-family="'Helvetica Neue','Avenir Next','Segoe UI',Arial,sans-serif" font-size="15" fill="#bdbdbd">Civic issue reporting by photo or voice in Hindi, Hinglish or</text>
+<text x="28" y="138" font-family="'Helvetica Neue','Avenir Next','Segoe UI',Arial,sans-serif" font-size="15" fill="#bdbdbd">English. Gemini vision scores priority and explains why, with</text>
+<text x="28" y="160" font-family="'Helvetica Neue','Avenir Next','Segoe UI',Arial,sans-serif" font-size="15" fill="#bdbdbd">SLA tracking and duplicate detection.</text>
+<rect x="28" y="180" width="65" height="26" rx="13" fill="none" stroke="#555"/><text x="60.5" y="197" text-anchor="middle" font-family="'Helvetica Neue','Avenir Next','Segoe UI',Arial,sans-serif" font-size="12.5" fill="#e6e6e6">Django</text>
+<rect x="101" y="180" width="95" height="26" rx="13" fill="none" stroke="#555"/><text x="148.5" y="197" text-anchor="middle" font-family="'Helvetica Neue','Avenir Next','Segoe UI',Arial,sans-serif" font-size="12.5" fill="#e6e6e6">PostgreSQL</text>
+<rect x="204" y="180" width="65" height="26" rx="13" fill="none" stroke="#555"/><text x="236.5" y="197" text-anchor="middle" font-family="'Helvetica Neue','Avenir Next','Segoe UI',Arial,sans-serif" font-size="12.5" fill="#e6e6e6">Docker</text>
+<rect x="277" y="180" width="65" height="26" rx="13" fill="none" stroke="#555"/><text x="309.5" y="197" text-anchor="middle" font-family="'Helvetica Neue','Avenir Next','Segoe UI',Arial,sans-serif" font-size="12.5" fill="#e6e6e6">Gemini</text>
+<line x1="28" y1="224" x2="552" y2="224" stroke="#2a2a2a"/>
+<text x="28" y="247" font-family="'Helvetica Neue','Avenir Next','Segoe UI',Arial,sans-serif" font-size="14" font-weight="600" fill="#fff">View source &#8599;</text></svg>
