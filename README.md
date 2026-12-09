@@ -12,11 +12,11 @@
 
 I'm a full-stack developer from Kanpur, India. I like owning a feature from the database schema to the last pixel: designing the interface, building the API behind it, and shipping it where real people can use it.
 
-- Third-year BCA at Dr. Virendra Swarup Institute of Computer Studies
-- Software developer intern at Ayursh, March to October 2026
-- Open-source contributor to Zulip, CircuitVerse, wger and bugOpsX
-- Hackathon participant
-- Building CivicConnect AI, Travel Explorer and Dev LinkTree
+→ Third-year BCA at Dr. Virendra Swarup Institute of Computer Studies<br>
+→ Software developer intern at Ayursh, March to October 2026<br>
+→ Open-source contributor to Zulip, CircuitVerse, wger and bugOpsX<br>
+→ Hackathon participant<br>
+→ Building CivicConnect AI, Travel Explorer and Dev LinkTree
 
 ## Stack
 
@@ -41,28 +41,26 @@ I'm a full-stack developer from Kanpur, India. I like owning a feature from the 
 <a href="https://cofeeshop-kappa.vercel.app/"><img src="assets/readme/cards/coffee-shop.svg" alt="Coffee Shop" width="48%"></a>
 </p>
 
-Each card opens the live demo, or the source code where there is no demo. Source code: [SwachDrishti](https://github.com/JANVI-CHATURVEDI/SwachDrishti) / [CivicConnect AI](https://github.com/JANVI-CHATURVEDI/CivicConnect) / [Travel Explorer](https://github.com/JANVI-CHATURVEDI/Travel-Destination-Explorer) / [TWEET](https://github.com/JANVI-CHATURVEDI/TWEET) / [Dev LinkTree](https://github.com/JANVI-CHATURVEDI/DevLinkTree) / [One-Time Secret](https://github.com/JANVI-CHATURVEDI/one-time-msg) / [Coffee Shop](https://github.com/JANVI-CHATURVEDI/Cofeeshop).
-
 ## Experience
 
-**Software developer intern, Ayursh** (March to October 2026)
-- Built production REST APIs and integrated Razorpay payments and Delhivery logistics.
-- Shipped features across 2+ applications and 3 backend services, with Flutter clients and Django backends.
-- Worked with MongoDB data models and fixed production issues through Git workflows.
+**Software developer intern, Ayursh** (March to October 2026)<br>
+→ Built production REST APIs and integrated Razorpay payments and Delhivery logistics.<br>
+→ Shipped features across 2+ applications and 3 backend services, with Flutter clients and Django backends.<br>
+→ Worked with MongoDB data models and fixed production issues through Git workflows.
 
-**Open-source contributor, Zulip, CircuitVerse, wger, bugOpsX** (2025 to present)
-- Merged 6+ pull requests, fixing UI/UX and access-control issues, with code review during Hacktoberfest.
+**Open-source contributor, Zulip, CircuitVerse, wger, bugOpsX** (2025 to present)<br>
+→ Merged 6+ pull requests, fixing UI/UX and access-control issues, with code review during Hacktoberfest.
 
-**Hackathon participant**
-- Built projects under time limits at hackathons.
+**Hackathon participant**<br>
+→ Built projects under time limits at hackathons.
 
-**UI/UX contributor, LearnAxis** (July 2025)
-- Designed UI/UX flows for a school and college management system. Received a Certificate of Recognition.
+**UI/UX contributor, LearnAxis** (July 2025)<br>
+→ Designed UI/UX flows for a school and college management system. Received a Certificate of Recognition.
 
 ## Education
 
-BCA, Dr. Virendra Swarup Institute of Computer Studies, Kanpur (2024 to 2027)
-Class XII, Gulmohar Public School, Kanpur, CBSE (2023 to 2024)
+→ BCA, Dr. Virendra Swarup Institute of Computer Studies, Kanpur (2024 to 2027)<br>
+→ Class XII, Gulmohar Public School, Kanpur, CBSE (2023 to 2024)
 
 ## GitHub
 
