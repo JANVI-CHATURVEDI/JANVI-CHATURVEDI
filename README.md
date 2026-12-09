@@ -65,6 +65,5 @@ Class XII, Gulmohar Public School, Kanpur, CBSE (2023 to 2024)
 ## GitHub
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=JANVI-CHATURVEDI&show_icons=true&rank_icon=github&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff" alt="GitHub stats" height="165">
-<img src="https://streak-stats.demolab.com/?user=JANVI-CHATURVEDI&background=000000&border=FFFFFF&stroke=FFFFFF&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&currStreakLabel=FFFFFF&sideNums=FFFFFF&sideLabels=FFFFFF&dates=9A9A9A" alt="GitHub streak" height="165">
+<img src="https://streak-stats.demolab.com/?user=JANVI-CHATURVEDI&background=000000&border=FFFFFF&stroke=FFFFFF&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&currStreakLabel=FFFFFF&sideNums=FFFFFF&sideLabels=FFFFFF&dates=9A9A9A" alt="GitHub streak" width="560">
 </p>
