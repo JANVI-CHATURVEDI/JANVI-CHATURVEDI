@@ -29,15 +29,33 @@ Currently exploring AI engineering, including RAG systems, and system design for
 
 ## Projects
 
-<p align="center">
-<a href="https://swachdrishti.vercel.app"><img src="assets/readme/cards/swachdrishti.svg" alt="SwachDrishti" width="48%"></a>
-<a href="https://github.com/JANVI-CHATURVEDI/CivicConnect"><img src="assets/readme/cards/civicconnect.svg" alt="CivicConnect AI" width="48%"></a>
-<a href="https://travel-destination-explorer-neon.vercel.app/"><img src="assets/readme/cards/travel-explorer.svg" alt="Travel Explorer" width="48%"></a>
-<a href="https://github.com/JANVI-CHATURVEDI/TWEET"><img src="assets/readme/cards/tweet.svg" alt="TWEET" width="48%"></a>
-<a href="https://dev-link-tree.vercel.app/"><img src="assets/readme/cards/dev-linktree.svg" alt="Dev LinkTree" width="48%"></a>
-<a href="https://one-time-msg.vercel.app/"><img src="assets/readme/cards/one-time-secret.svg" alt="One-Time Secret" width="48%"></a>
-<a href="https://cofeeshop-kappa.vercel.app/"><img src="assets/readme/cards/coffee-shop.svg" alt="Coffee Shop" width="48%"></a>
-</p>
+**SwachDrishti** | Django, React, PostgreSQL, Leaflet<br>
+Users report garbage with a GPS pin and photo. AI scores each report, supervisors dispatch workers from a live map, and users verify the fix.<br>
+[Live](https://swachdrishti.vercel.app) · [GitHub](https://github.com/JANVI-CHATURVEDI/SwachDrishti)
+
+**CivicConnect AI** (in progress) | Django, PostgreSQL, Docker, Gemini<br>
+Civic issue reporting by photo or voice in Hindi, Hinglish or English. Gemini vision scores priority and explains why, with SLA tracking and duplicate detection.<br>
+[GitHub](https://github.com/JANVI-CHATURVEDI/CivicConnect)
+
+**Travel Explorer** | React, Tailwind CSS, Leaflet<br>
+24 places across 6 regions with live photos, weather and facts from Wikipedia and Open-Meteo, filters, five-day forecasts and a map.<br>
+[Live](https://travel-destination-explorer-neon.vercel.app/) · [GitHub](https://github.com/JANVI-CHATURVEDI/Travel-Destination-Explorer)
+
+**TWEET** | Django, PostgreSQL, Tailwind CSS<br>
+Microblogging with auth, profiles, media posts, likes, follows and optimized database queries.<br>
+[Live](https://janvi-tweet.up.railway.app/) · [GitHub](https://github.com/JANVI-CHATURVEDI/TWEET)
+
+**Dev LinkTree** | React, Tailwind CSS<br>
+Link-in-bio builder with a drag-and-drop editor, live preview and theme customization.<br>
+[Live](https://dev-link-tree.vercel.app/) · [GitHub](https://github.com/JANVI-CHATURVEDI/DevLinkTree)
+
+**One-Time Secret** | React, Appwrite, Tailwind CSS<br>
+Messages that can be read only once, with automatic expiry and secure media storage.<br>
+[Live](https://one-time-msg.vercel.app/) · [GitHub](https://github.com/JANVI-CHATURVEDI/one-time-msg)
+
+**Coffee Shop** | HTML, Tailwind CSS<br>
+Responsive landing page with smooth scroll animations and a menu showcase, designed and built solo.<br>
+[Live](https://cofeeshop-kappa.vercel.app/) · [GitHub](https://github.com/JANVI-CHATURVEDI/Cofeeshop)
 
 ## Experience
 
