@@ -1,7 +1,7 @@
-<p align="center"><img src="assets/readme/banner.svg" alt="janvi" width="100%"></p>
+<p align="center"><img src="assets/readme/butterflies.png" alt="janvi" width="100%"></p>
 
 <p align="center">
-<a href="https://janvi-chaturvedi.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square" alt="Portfolio"></a>
+<a href="https://janvi-chaturvedi.me/"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/janvi1010/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=flat-square" alt="LinkedIn"></a>
 <a href="https://x.com/janvi_0x"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
 <a href="mailto:janvichaturvedi82@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
@@ -10,11 +10,11 @@
 
 ## About
 
-Full-stack developer working primarily in Python, Django and React. I build the backend systems and the applications around them: relational and document data models, REST APIs, third-party integrations, and the interfaces that consume them.
+Full-stack developer building backend systems and the interfaces around them, mostly with Django and React.
 
-At Ayursh I developed production Django services behind Flutter clients, including Razorpay payment and Delhivery logistics integrations. Independently, I built SwachDrishti and CivicConnect AI end to end: PostgreSQL schemas, role-based workflows, Gemini-backed analysis and containerized deployment. Contributions to Zulip, CircuitVerse and wger have meant working inside large, unfamiliar codebases.
+At Ayursh, I built 15+ production REST APIs serving 60,000+ users, including Razorpay payment and Delhivery logistics integrations. In open source, I have 6+ merged pull requests across projects such as Zulip, CircuitVerse and wger.
 
-Currently exploring AI engineering, including RAG systems, and system design for scalable architectures.
+Currently exploring AI engineering and system design. Always open to new roles and collaborations.
 
 ## Stack
 
