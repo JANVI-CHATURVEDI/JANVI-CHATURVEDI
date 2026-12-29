@@ -55,7 +55,7 @@ Messages that can be read only once, with automatic expiry and secure media stor
 
 **Coffee Shop** | HTML, Tailwind CSS<br>
 Responsive landing page with smooth scroll animations and a menu showcase, designed and built solo.<br>
-[Live](https://cofeeshop-kappa.vercel.app/) · [GitHub](https://github.com/JANVI-CHATURVEDI/Cofeeshop)
+[Live](https://sara-roasters.vercel.app/) · [GitHub](https://github.com/JANVI-CHATURVEDI/Cofeeshop)
 
 ## Experience
 
