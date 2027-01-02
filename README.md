@@ -85,22 +85,6 @@ Filter destinations by mood, region, and budget on a map. The filters live in th
 
 [Explore destinations](https://travel-destination-explorer-neon.vercel.app/) · [20-second walkthrough](https://github.com/JANVI-CHATURVEDI/Travel-Destination-Explorer#demo)
 
-### [One-Time Secret](https://github.com/JANVI-CHATURVEDI/one-time-msg)
-
-*React · Vite · Appwrite*
-
-Share text or a photo through a link with a viewing countdown. When the timer ends, the viewer requests deletion of the message and any attached photo from Appwrite.
-
-[Live demo](https://one-time-msg.vercel.app/)
-
-### [Personal Portfolio](https://github.com/JANVI-CHATURVEDI/My-Portfolio)
-
-*Next.js · TypeScript · Framer Motion · Supabase*
-
-Project case studies with short video walkthroughs, a Quick Note postcard flow with an approval queue, and a reusable Forest Tree component distributed through a shadcn registry.
-
-[Visit the portfolio](https://janvi-chaturvedi.me/) · [Explore Forest Tree](https://janvi-chaturvedi.me/components/forest-tree)
-
 <details>
 <summary>More projects and experiments</summary>
 
