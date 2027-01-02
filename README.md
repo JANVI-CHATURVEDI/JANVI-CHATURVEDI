@@ -29,6 +29,14 @@ Currently exploring AI engineering and system design. Always open to new roles a
 
 ## Projects
 
+### [Kissa](https://github.com/Shivamsinghmer/kissa)
+
+*Next.js · TypeScript · Three.js · Supabase · Sarvam AI*
+
+Families can rebuild a remembered home in 3D and attach stories, questions, and voice notes to individual objects. For the Sarvam Year-End Hackathon, I built the responsive Memories panel with English and Hindi controls, on-demand captions, and reply updates that preserve unsaved drafts. I tested voice playback and consent withdrawal on two physical phones.
+
+[Live app](https://kissa-sage.vercel.app/) · [Walkthrough](https://kissa-sage.vercel.app/walkthrough.html)
+
 ### [Tweet](https://github.com/JANVI-CHATURVEDI/TWEET)
 
 *Django · PostgreSQL · Channels · Playwright*
