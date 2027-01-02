@@ -33,7 +33,9 @@ Currently exploring AI engineering and system design. Always open to new roles a
 
 *Next.js · TypeScript · Three.js · Supabase · Sarvam AI*
 
-Families can rebuild a remembered home in 3D and attach stories, questions, and voice notes to individual objects. For the Sarvam Year-End Hackathon, I built the responsive Memories panel with English and Hindi controls, on-demand captions, and reply updates that preserve unsaved drafts. I tested voice playback and consent withdrawal on two physical phones.
+A place where families can rebuild remembered homes in 3D and preserve the stories attached to them.
+
+During the Sarvam Year-End Hackathon, I built the responsive Memories panel with bilingual controls, on-demand captions, and draft-preserving reply updates. I also led end-to-end testing, identifying and reporting issues across the entire application and validating critical flows on physical devices.
 
 [Live app](https://kissa-sage.vercel.app/) · [Walkthrough](https://kissa-sage.vercel.app/walkthrough.html)
 
@@ -41,7 +43,9 @@ Families can rebuild a remembered home in 3D and attach stories, questions, and 
 
 *Django · PostgreSQL · Channels · Playwright*
 
-Follow one topic from a creator or subscribe to a single post as it becomes a series. Unsaid lets an anonymous author and a reader share their handles by mutual consent. Studio showcases code and projects, and posts support long-form articles and before-and-after sliders. A regression test checks that a 50-post feed stays within 10 database queries.
+A social platform where conversations evolve into topics, series, and anonymous connections.
+
+I built its backend workflows and focused on database efficiency, writing a regression test that keeps a 50-post feed within 10 database queries. Features include mutual-consent identity reveals, long-form publishing, and project showcases.
 
 [Live app](https://tweet-hveo.onrender.com/) · [20-second walkthrough](https://github.com/JANVI-CHATURVEDI/TWEET#demo)
 
@@ -49,23 +53,29 @@ Follow one topic from a creator or subscribe to a single post as it becomes a se
 
 *Next.js · TypeScript · Supabase · SVG · IndexedDB*
 
-Turn photos into a digital scrapbook with editable spreads, photo cutouts, and objects that link between pages. Share a published snapshot or export an interactive HTML book. Shared boards apply edits against the latest saved revision and keep conflicting edits recoverable.
+A digital scrapbook where photos become interactive spreads, cutouts, and connected stories.
 
-[Open the editor](https://somewhereodd.vercel.app/) · [Flip through a sample book](https://somewhereodd.vercel.app/s/demo)
+I built the interactive editing experience, local persistence, and collaborative revision handling, including conflict recovery so concurrent edits don't silently disappear.
+
+[Open the editor](https://somewhereodd.vercel.app/) · [Sample book](https://somewhereodd.vercel.app/s/demo)
 
 ### [CivicConnect](https://github.com/JANVI-CHATURVEDI/CivicConnect)
 
 *Django REST Framework · PostgreSQL · Leaflet · Docker*
 
-A resident can report a civic issue, follow its repair, and reopen it if the fix falls short. Staff queues are scoped by jurisdiction and every status change writes an audit event. Civic Pulse lets anyone filter public reports on a map that uses rounded locations and keeps reporter details private.
+Turning civic complaints into trackable repairs, with transparency built into every step.
 
-[Live app](https://civicconnect-z7u1.onrender.com/) · [Walkthrough and screenshots](https://github.com/JANVI-CHATURVEDI/CivicConnect#see-it-in-action)
+I built jurisdiction-aware staff workflows, audit-backed status tracking, and a privacy-conscious public map. Residents can follow repairs and reopen issues when the resolution falls short.
+
+[Live app](https://civicconnect-z7u1.onrender.com/) · [Walkthrough](https://github.com/JANVI-CHATURVEDI/CivicConnect#see-it-in-action)
 
 ### [SwachDrishti](https://github.com/JANVI-CHATURVEDI/SwachDrishti)
 
 *Django REST Framework · React · PostgreSQL · Leaflet · Gemini*
 
-A waste report starts with a GPS pin and photo. Supervisors assign crews from a live map, workers upload an after-photo, and residents confirm or reopen the cleanup. The dispatch queue explains its priority using factors like severity and recurrence, with a rule-based fallback when Gemini is unavailable.
+Making waste cleanup visible, traceable, and accountable from report to resolution.
+
+I built GPS-based reporting and cleanup workflows, live-map dispatch, and priority logic using severity and recurrence, with rule-based fallbacks when Gemini is unavailable.
 
 [Live demo](https://swachdrishti.vercel.app/)
 
@@ -73,7 +83,9 @@ A waste report starts with a GPS pin and photo. Supervisors assign crews from a 
 
 *React · TypeScript · Zustand · PostgreSQL · Razorpay Test Mode*
 
-A coffee finder pairs your brewer with an in-stock Indian bean and grind, then sends you to a recipe, brew timer, or shop. The server recalculates bag totals and checks stock. It marks a test order paid after verifying the Razorpay webhook and matching the amount and currency.
+A coffee storefront that connects Indian beans, brewing preferences, and the perfect cup.
+
+I built the shopping experience alongside its commerce logic, including server-side price recalculation, stock validation, and Razorpay webhook verification.
 
 [Try the storefront](https://sara-roasters.vercel.app/) · [Test checkout](https://github.com/JANVI-CHATURVEDI/Cofeeshop#test-checkout)
 
@@ -81,7 +93,9 @@ A coffee finder pairs your brewer with an in-stock Indian bean and grind, then s
 
 *React · React Router · Leaflet · Open-Meteo · OpenStreetMap*
 
-Filter destinations by mood, region, and budget on a map. The filters live in the URL, so the same search can be shared or reopened. Each guide uses monthly temperature and rainfall to suggest when to go, with five-day forecasts, nearby places, and estimated trip costs.
+Turning the search for somewhere to go into an interactive travel-planning experience.
+
+I integrated maps, live weather, seasonal insights, nearby places, and trip-cost estimates. URL-driven filters also make searches shareable and easy to revisit.
 
 [Explore destinations](https://travel-destination-explorer-neon.vercel.app/) · [20-second walkthrough](https://github.com/JANVI-CHATURVEDI/Travel-Destination-Explorer#demo)
 
