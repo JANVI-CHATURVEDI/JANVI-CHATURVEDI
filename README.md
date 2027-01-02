@@ -29,33 +29,88 @@ Currently exploring AI engineering and system design. Always open to new roles a
 
 ## Projects
 
-**SwachDrishti** | Django, React, PostgreSQL, Leaflet<br>
-Users report garbage with a GPS pin and photo. AI scores each report, supervisors dispatch workers from a live map, and users verify the fix.<br>
-[Live](https://swachdrishti.vercel.app) · [GitHub](https://github.com/JANVI-CHATURVEDI/SwachDrishti)
+### [Tweet](https://github.com/JANVI-CHATURVEDI/TWEET)
 
-**CivicConnect AI** (in progress) | Django, PostgreSQL, Docker, Gemini<br>
-Civic issue reporting by photo or voice in Hindi, Hinglish or English. Gemini vision scores priority and explains why, with SLA tracking and duplicate detection.<br>
-[GitHub](https://github.com/JANVI-CHATURVEDI/CivicConnect)
+*Django · PostgreSQL · Channels · Playwright*
 
-**Travel Explorer** | React, Tailwind CSS, Leaflet<br>
-24 places across 6 regions with live photos, weather and facts from Wikipedia and Open-Meteo, filters, five-day forecasts and a map.<br>
-[Live](https://travel-destination-explorer-neon.vercel.app/) · [GitHub](https://github.com/JANVI-CHATURVEDI/Travel-Destination-Explorer)
+Follow one topic from a creator or subscribe to a single post as it becomes a series. Unsaid lets an anonymous author and a reader share their handles by mutual consent. Studio showcases code and projects, and posts support long-form articles and before-and-after sliders. A regression test checks that a 50-post feed stays within 10 database queries.
 
-**TWEET** | Django, PostgreSQL, Tailwind CSS<br>
-Microblogging with auth, profiles, media posts, likes, follows and optimized database queries.<br>
-[Live](https://janvi-tweet.up.railway.app/) · [GitHub](https://github.com/JANVI-CHATURVEDI/TWEET)
+[Live app](https://tweet-hveo.onrender.com/) · [20-second walkthrough](https://github.com/JANVI-CHATURVEDI/TWEET#demo)
 
-**Dev LinkTree** | React, Tailwind CSS<br>
-Link-in-bio builder with a drag-and-drop editor, live preview and theme customization.<br>
-[Live](https://dev-link-tree.vercel.app/) · [GitHub](https://github.com/JANVI-CHATURVEDI/DevLinkTree)
+### [Oddspace](https://github.com/JANVI-CHATURVEDI/DevLinkTree)
 
-**One-Time Secret** | React, Appwrite, Tailwind CSS<br>
-Messages that can be read only once, with automatic expiry and secure media storage.<br>
-[Live](https://one-time-msg.vercel.app/) · [GitHub](https://github.com/JANVI-CHATURVEDI/one-time-msg)
+*Next.js · TypeScript · Supabase · SVG · IndexedDB*
 
-**Coffee Shop** | HTML, Tailwind CSS<br>
-Responsive landing page with smooth scroll animations and a menu showcase, designed and built solo.<br>
-[Live](https://sara-roasters.vercel.app/) · [GitHub](https://github.com/JANVI-CHATURVEDI/Cofeeshop)
+Turn photos into a digital scrapbook with editable spreads, photo cutouts, and objects that link between pages. Share a published snapshot or export an interactive HTML book. Shared boards apply edits against the latest saved revision and keep conflicting edits recoverable.
+
+[Open the editor](https://somewhereodd.vercel.app/) · [Flip through a sample book](https://somewhereodd.vercel.app/s/demo)
+
+### [CivicConnect](https://github.com/JANVI-CHATURVEDI/CivicConnect)
+
+*Django REST Framework · PostgreSQL · Leaflet · Docker*
+
+A resident can report a civic issue, follow its repair, and reopen it if the fix falls short. Staff queues are scoped by jurisdiction and every status change writes an audit event. Civic Pulse lets anyone filter public reports on a map that uses rounded locations and keeps reporter details private.
+
+[Live app](https://civicconnect-z7u1.onrender.com/) · [Walkthrough and screenshots](https://github.com/JANVI-CHATURVEDI/CivicConnect#see-it-in-action)
+
+### [SwachDrishti](https://github.com/JANVI-CHATURVEDI/SwachDrishti)
+
+*Django REST Framework · React · PostgreSQL · Leaflet · Gemini*
+
+A waste report starts with a GPS pin and photo. Supervisors assign crews from a live map, workers upload an after-photo, and residents confirm or reopen the cleanup. The dispatch queue explains its priority using factors like severity and recurrence, with a rule-based fallback when Gemini is unavailable.
+
+[Live demo](https://swachdrishti.vercel.app/)
+
+### [Sāra Coffee Roasters](https://github.com/JANVI-CHATURVEDI/Cofeeshop)
+
+*React · TypeScript · Zustand · PostgreSQL · Razorpay Test Mode*
+
+A coffee finder pairs your brewer with an in-stock Indian bean and grind, then sends you to a recipe, brew timer, or shop. The server recalculates bag totals and checks stock. It marks a test order paid after verifying the Razorpay webhook and matching the amount and currency.
+
+[Try the storefront](https://sara-roasters.vercel.app/) · [Test checkout](https://github.com/JANVI-CHATURVEDI/Cofeeshop#test-checkout)
+
+### [Travel Destination Explorer](https://github.com/JANVI-CHATURVEDI/Travel-Destination-Explorer)
+
+*React · React Router · Leaflet · Open-Meteo · OpenStreetMap*
+
+Filter destinations by mood, region, and budget on a map. The filters live in the URL, so the same search can be shared or reopened. Each guide uses monthly temperature and rainfall to suggest when to go, with five-day forecasts, nearby places, and estimated trip costs.
+
+[Explore destinations](https://travel-destination-explorer-neon.vercel.app/) · [20-second walkthrough](https://github.com/JANVI-CHATURVEDI/Travel-Destination-Explorer#demo)
+
+### [One-Time Secret](https://github.com/JANVI-CHATURVEDI/one-time-msg)
+
+*React · Vite · Appwrite*
+
+Share text or a photo through a link with a viewing countdown. When the timer ends, the viewer requests deletion of the message and any attached photo from Appwrite.
+
+[Live demo](https://one-time-msg.vercel.app/)
+
+### [Personal Portfolio](https://github.com/JANVI-CHATURVEDI/My-Portfolio)
+
+*Next.js · TypeScript · Framer Motion · Supabase*
+
+Project case studies with short video walkthroughs, a Quick Note postcard flow with an approval queue, and a reusable Forest Tree component distributed through a shadcn registry.
+
+[Visit the portfolio](https://janvi-chaturvedi.me/) · [Explore Forest Tree](https://janvi-chaturvedi.me/components/forest-tree)
+
+<details>
+<summary>More projects and experiments</summary>
+
+- [AZRA](https://github.com/JANVI-CHATURVEDI/AZRA) — A studio site with scroll-driven service sections, a work gallery, and a contact flow built in Next.js with GSAP and Lenis.
+- [FasalSetu](https://github.com/JANVI-CHATURVEDI/FasalSetu) — A farmer-marketplace prototype for comparing crop prices and market distances, finding buyers, and drafting a crop listing.
+- [TUTEDUDE](https://github.com/JANVI-CHATURVEDI/TUTEDUDE) — A React marketplace prototype with supplier profiles, product search, cart, order tracking, and supplier dashboard screens.
+- [Itzfizz Scroll Animation](https://github.com/JANVI-CHATURVEDI/itzfizz-scroll-animation) — A GSAP ScrollTrigger study that ties a moving car, its trail, and a letter reveal to scroll position. [See it move](https://itzfizz-scroll-animation-ten.vercel.app/)
+- [GitHub Issue Notifier](https://github.com/JANVI-CHATURVEDI/github-issue-notifier) — A scheduled Python workflow that emails open, unassigned issues tagged `good first issue` or `help wanted`.
+- [Portfolio static edition](https://github.com/JANVI-CHATURVEDI/portfolio) — A Next.js portfolio that generates a route for each project from a typed content file at build time.
+- [Earlier portfolio](https://github.com/JANVI-CHATURVEDI/main-folio) — A React and Vite site with separate project, résumé, and contact views.
+- [React Quiz](https://github.com/JANVI-CHATURVEDI/react-quiz-app) — A 20-question React interview quiz with a final score, performance feedback, and a restart flow.
+- [To-Do List](https://github.com/JANVI-CHATURVEDI/To-Do-List) — A vanilla JavaScript task list that persists tasks and completion states in local storage.
+- [Streaming landing-page study](https://github.com/JANVI-CHATURVEDI/net-clone) — An early HTML and CSS exercise covering a hero, membership form layout, and FAQ.
+- [QR Code Component](https://github.com/JANVI-CHATURVEDI/qr-code) — A Frontend Mentor exercise in matching a small responsive card with HTML and CSS.
+- [Rock, Paper, Scissors](https://github.com/JANVI-CHATURVEDI/ROCK-PAPER-SCISSOR-GAME) — My first Java game.
+- [LeetCode Notes and Solutions](https://github.com/JANVI-CHATURVEDI/LEETCODE) — A practice archive grouped by topics such as arrays, graphs, and dynamic programming.
+
+</details>
 
 ## Experience
 
